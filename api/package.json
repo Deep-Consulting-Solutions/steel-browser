@@ -79,7 +79,7 @@
     "@fastify/view": "10.0.2",
     "@scalar/fastify-api-reference": "^1.25.116",
     "archiver": "^7.0.1",
-    "axios": "^1.12.0",
+    "axios": "^1.23.0",
     "cheerio": "^1.1.2",
     "chokidar": "^4.0.3",
     "defuddle": "^0.18.1",
